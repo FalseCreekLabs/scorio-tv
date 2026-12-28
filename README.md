@@ -135,7 +135,7 @@ Playoffs and cups from the first round to the final, with scores, seeds and star
 </tr>
 </table>
 
-**96 leagues and competitions**
+**100 leagues and competitions**
 
 | | |
 | --- | --- |
@@ -149,8 +149,8 @@ Playoffs and cups from the first round to the final, with scores, seeds and star
 | **Golf** | PGA Tour · LPGA · DP World Tour · Korn Ferry Tour · PGA Tour Champions |
 | **Soccer, England and Scotland** | Premier League · Championship · League One · League Two · Women's Super League · FA Cup · Carabao Cup · Scottish Premiership · Scottish Cup · Scottish League Cup |
 | **Soccer, Europe** | LaLiga · LaLiga 2 · Copa del Rey · Bundesliga · 2. Bundesliga · DFB-Pokal · Serie A · Serie B · Coppa Italia · Ligue 1 · Ligue 2 · Coupe de France · Eredivisie · KNVB Beker · Liga Portugal · Taça de Portugal · Belgian Pro League · Süper Lig |
-| **Soccer, Americas** | MLS · NWSL · U.S. Open Cup · USL Championship · Northern Super League · Liga MX · Leagues Cup · Brasileirão · Argentina Liga Profesional |
-| **Soccer, Asia and Australia** | Saudi Pro League · A-League Men |
+| **Soccer, Americas** | MLS · NWSL · U.S. Open Cup · USL Championship · Northern Super League · Canadian Premier League · College Soccer · Women's College Soccer · Liga MX · Leagues Cup · Brasileirão · Argentina Liga Profesional |
+| **Soccer, Asia and Australia** | J1 League · Saudi Pro League · A-League Men |
 | **Soccer, continental cups** | Champions League · Europa League · Conference League · Concacaf Champions Cup · Libertadores · Sudamericana · FIFA Club World Cup |
 | **Soccer, national teams** | FIFA World Cup · World Cup Qualifying (all six regions) · UEFA Euro · Euro Qualifying · UEFA Nations League · Copa America · Concacaf Gold Cup · Concacaf Nations League · Internationals |
 | **Rugby** | Six Nations · Nations Championship · Rugby Championship · Rugby Tests · Rugby World Cup · Premiership Rugby · Top 14 · United Rugby Championship · Champions Cup · Challenge Cup · NRL |
